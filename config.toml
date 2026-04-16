@@ -1,0 +1,10 @@
+[temporal.source]
+address = "temporal.apollocollab.com"
+tls = true
+
+[temporal.target]
+address = "localhost:7233"
+tls = false
+
+[output]
+dir = "dist/prod"

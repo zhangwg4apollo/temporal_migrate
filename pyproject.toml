@@ -1,0 +1,27 @@
+[project]
+name = "temporal-migrate"
+version = "0.1.0"
+description = "Backup and restore Temporal schedules as JSON"
+authors = [
+    { name = "jack", email = "zwgmlr3@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "loguru>=0.7.3",
+    "temporalio>=1.25.0",
+]
+
+[project.scripts]
+temporal-migrate = "temporal_migrate.cli:main"
+tm = "temporal_migrate.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black>=26.3.1",
+    "pytest>=9.0.3",
+    "ruff>=0.15.10",
+]
